@@ -1,1 +1,1 @@
-# HIT-external-spam-bot-discord
+# spamglobalbot
